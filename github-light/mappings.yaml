@@ -1,0 +1,181 @@
+# Adapted from Primer's official GitHub Light Default theme (MIT).
+---
+color_classes:
+  EditorStatesLight: GitHubLightEditorStatesLight
+  PopupAuditLight: QtPopupAuditLight
+  ChromeLight: ChromeLight
+  SurfaceLight: GitHubLightSurfaceLight
+  NativeUiLight: GitHubLightNativeUiLight
+  GroupLight: GitHubLightGroupLight
+  SyntaxLight: GitHubLightSyntaxLight
+  PythonLight: GitHubLightPythonLight
+  HelpLight: GitHubLightHelpLight
+  PaneBordersLight: GitHubLightPaneBordersLight
+  Logos: Logos
+semantic_mappings:
+  light:
+    COLOR_MENU_BACKGROUND: PopupAuditLight.B10
+    COLOR_MENU_TEXT: PopupAuditLight.B20
+    COLOR_MENU_SELECTED_BACKGROUND: PopupAuditLight.B30
+    COLOR_MENU_SELECTED_TEXT: PopupAuditLight.B40
+    COLOR_MENU_BORDER: PopupAuditLight.B50
+    COLOR_SWITCHER_BACKGROUND: PopupAuditLight.B60
+    COLOR_SWITCHER_SELECTED_BACKGROUND: PopupAuditLight.B70
+    COLOR_SWITCHER_BORDER: PopupAuditLight.B80
+    COLOR_SWITCHER_INPUT_BACKGROUND: PopupAuditLight.B90
+    COLOR_BUTTON_TEXT: ChromeLight.B80
+    COLOR_BUTTON_BORDER: ChromeLight.B60
+    COLOR_BUTTON_PRESSED_BACKGROUND: ChromeLight.B50
+    COLOR_BUTTON_HOVER_BACKGROUND: ChromeLight.B40
+    COLOR_BUTTON_BACKGROUND: ChromeLight.B30
+    COLOR_TAB_BACKGROUND: ChromeLight.B20
+    COLOR_PANE_BORDER: PaneBordersLight.B10
+    COLOR_EDITOR_BORDER: PaneBordersLight.B20
+    COLOR_SIDEBAR_BORDER: PaneBordersLight.B30
+    COLOR_BACKGROUND_1: SurfaceLight.B10
+    COLOR_BACKGROUND_2: SurfaceLight.B20
+    COLOR_BACKGROUND_3: SurfaceLight.B30
+    COLOR_BACKGROUND_4: ChromeLight.B20
+    COLOR_BACKGROUND_5: SurfaceLight.B40
+    COLOR_BACKGROUND_6: SurfaceLight.B50
+    COLOR_TEXT_1: SurfaceLight.B60
+    COLOR_TEXT_2: SurfaceLight.B70
+    COLOR_TEXT_3: SurfaceLight.B70
+    COLOR_TEXT_4: SurfaceLight.B60
+    COLOR_ACCENT_1: SurfaceLight.B80
+    COLOR_ACCENT_2: EditorStatesLight.B30
+    COLOR_ACCENT_3: SurfaceLight.B90
+    COLOR_ACCENT_4: SurfaceLight.B30
+    COLOR_ACCENT_5: SurfaceLight.B100
+    COLOR_DISABLED: SurfaceLight.B70
+    COLOR_EMPTY: SurfaceLight.B30
+    COLOR_STATUSBAR_BACKGROUND: NativeUiLight.B10
+    COLOR_STATUSBAR_TEXT: NativeUiLight.B20
+    COLOR_TOOLBAR_BACKGROUND: ChromeLight.B10
+    COLOR_EDITOR_LINE_NUMBER: NativeUiLight.B30
+    COLOR_TAB_TEXT: NativeUiLight.B20
+    COLOR_TAB_SELECTED_TEXT: NativeUiLight.B20
+    COLOR_TAB_SELECTED_BACKGROUND: NativeUiLight.B10
+    COLOR_TAB_HOVER_BACKGROUND: ChromeLight.B70
+    COLOR_TAB_SELECTED_ACCENT: NativeUiLight.B50
+    COLOR_TREE_TEXT: NativeUiLight.B20
+    COLOR_TREE_INACTIVE_SELECTION_TEXT: NativeUiLight.B20
+    COLOR_TREE_HOVER_BACKGROUND: NativeUiLight.B60
+    COLOR_TREE_SELECTED_BACKGROUND: NativeUiLight.B70
+    COLOR_TREE_INACTIVE_SELECTION_BACKGROUND: NativeUiLight.B60
+    COLOR_TREE_SELECTED_TEXT: NativeUiLight.B20
+    COLOR_SUCCESS_1: SurfaceLight.B110
+    COLOR_SUCCESS_2: SurfaceLight.B120
+    COLOR_SUCCESS_3: SurfaceLight.B130
+    COLOR_SUCCESS_4: SurfaceLight.B140
+    COLOR_SUCCESS_5: SurfaceLight.B150
+    COLOR_ERROR_1: SurfaceLight.B160
+    COLOR_ERROR_2: SurfaceLight.B170
+    COLOR_ERROR_3: SurfaceLight.B180
+    COLOR_ERROR_4: SurfaceLight.B190
+    COLOR_ERROR_5: SurfaceLight.B200
+    COLOR_WARN_1: SurfaceLight.B210
+    COLOR_WARN_2: SurfaceLight.B220
+    COLOR_WARN_3: SurfaceLight.B230
+    COLOR_WARN_4: SurfaceLight.B240
+    COLOR_WARN_5: SurfaceLight.B250
+    ICON_1: SurfaceLight.B60
+    ICON_2: SurfaceLight.B260
+    ICON_3: SurfaceLight.B270
+    ICON_4: SurfaceLight.B280
+    ICON_5: SurfaceLight.B290
+    ICON_6: SurfaceLight.B50
+    ICON_7: SurfaceLight.B290
+    GROUP_1: GroupLight.B10
+    GROUP_2: GroupLight.B20
+    GROUP_3: GroupLight.B30
+    GROUP_4: GroupLight.B40
+    GROUP_5: GroupLight.B50
+    GROUP_6: GroupLight.B60
+    GROUP_7: GroupLight.B70
+    GROUP_8: GroupLight.B80
+    GROUP_9: GroupLight.B90
+    GROUP_10: GroupLight.B100
+    GROUP_11: GroupLight.B110
+    GROUP_12: GroupLight.B120
+    COLOR_HIGHLIGHT_1: SurfaceLight.B30
+    COLOR_HIGHLIGHT_2: SurfaceLight.B40
+    COLOR_HIGHLIGHT_3: SurfaceLight.B30
+    COLOR_HIGHLIGHT_4: SurfaceLight.B100
+    COLOR_OCCURRENCE_1: SurfaceLight.B80
+    COLOR_OCCURRENCE_2: SurfaceLight.B10
+    COLOR_OCCURRENCE_3: SurfaceLight.B30
+    COLOR_OCCURRENCE_4: EditorStatesLight.B50
+    COLOR_OCCURRENCE_5: SurfaceLight.B40
+    EDITOR_BACKGROUND: SyntaxLight.B10
+    EDITOR_CURRENTLINE: EditorStatesLight.B20
+    EDITOR_CURRENTCELL: EditorStatesLight.B10
+    EDITOR_OCCURRENCE: EditorStatesLight.B40
+    EDITOR_CTRLCLICK: SyntaxLight.B20
+    EDITOR_SIDEAREAS: SyntaxLight.B10
+    EDITOR_MATCHED_P: EditorStatesLight.B60
+    EDITOR_UNMATCHED_P: SyntaxLight.B30
+    EDITOR_NORMAL: [SyntaxLight.B40, false, false]
+    EDITOR_KEYWORD: [SyntaxLight.B50, false, false]
+    EDITOR_MAGIC: [SyntaxLight.B60, false, false]
+    EDITOR_BUILTIN: [SyntaxLight.B70, false, false]
+    EDITOR_DEFINITION: [SyntaxLight.B70, false, false]
+    EDITOR_COMMENT: [SyntaxLight.B80, false, false]
+    EDITOR_STRING: [SyntaxLight.B90, false, false]
+    EDITOR_NUMBER: [SyntaxLight.B100, false, false]
+    EDITOR_INSTANCE: [SyntaxLight.B100, false, false]
+    EDITOR_SYMBOL: [SyntaxLight.B110, false, false]
+    EDITOR_OPERATOR: [PythonLight.B10, false, false]
+    EDITOR_WORD_OPERATOR: [PythonLight.B20, false, false]
+    EDITOR_PUNCTUATION: [PythonLight.B30, false, false]
+    EDITOR_SEPARATOR: [PythonLight.B30, false, false]
+    EDITOR_CLASS: [PythonLight.B40, false, false]
+    EDITOR_FUNCTION_CALL: [PythonLight.B50, false, false]
+    EDITOR_DOCSTRING: [SyntaxLight.B90, false, false]
+    EDITOR_TYPE: [PythonLight.B10, false, false]
+    EDITOR_BASECLASS: [PythonLight.B40, false, false]
+    EDITOR_STORAGE: [PythonLight.B20, false, false]
+    EDITOR_CONSTANT: [PythonLight.B10, false, false]
+    EDITOR_VARIABLE: [PythonLight.B30, false, false]
+    EDITOR_PARAMETER: [PythonLight.B30, false, false]
+    EDITOR_CLASS_REFERENCE: [PythonLight.B40, false, false]
+    EDITOR_BRACKET_1: [PythonLight.B60, false, false]
+    EDITOR_BRACKET_2: [PythonLight.B70, false, false]
+    EDITOR_BRACKET_3: [PythonLight.B80, false, false]
+    EDITOR_BRACKET_4: [PythonLight.B90, false, false]
+    EDITOR_BRACKET_5: [PythonLight.B100, false, false]
+    EDITOR_BRACKET_6: [PythonLight.B110, false, false]
+    PYTHON_LOGO_UP: Logos.B10
+    PYTHON_LOGO_DOWN: Logos.B20
+    SPYDER_LOGO_BACKGROUND: SurfaceLight.B10
+    SPYDER_LOGO_WEB: SurfaceLight.B60
+    SPYDER_LOGO_SNAKE: SurfaceLight.B60
+    SPECIAL_TABS_SEPARATOR: SurfaceLight.B40
+    SPECIAL_TABS_SELECTED: NativeUiLight.B10
+    COLOR_HEART: SurfaceLight.B280
+    TIP_TITLE_COLOR: SurfaceLight.B260
+    TIP_CHAR_HIGHLIGHT_COLOR: SurfaceLight.B70
+    OPACITY_TOOLTIP: 230
+    TAB_SELECTED_ACCENT_INNER_EDGE: 0
+    TAB_SELECTED_ACCENT_WIDTH: 2
+css_overrides:
+  --syn-operator: EDITOR_OPERATOR
+  --header-bg-color: HelpLight.B10
+  --header-text-color: HelpLight.B20
+  --syn-error-bg: HelpLight.B30
+  --warning-bg: HelpLight.B40
+  --link-color: HelpLight.B50
+  --hover-color: HelpLight.B60
+  --note-bg: COLOR_HIGHLIGHT_1
+  --border-light: COLOR_BACKGROUND_5
+appeal_overrides:
+  --heart: COLOR_HEART
+  --highlight: EDITOR_MAGIC
+  --hand: EDITOR_DEFINITION
+  --link-color: HelpLight.B50
+  --hover-color: HelpLight.B60
+pydoc_overrides:
+  --header-bg-color: HelpLight.B10
+  --header-text-color: HelpLight.B20
+  --link-color: HelpLight.B50
+  --hover-color: HelpLight.B60

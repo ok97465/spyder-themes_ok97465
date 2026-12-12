@@ -1,0 +1,26 @@
+# Upstream repository: https://github.com/JetBrains/intellij-community
+# Source: DefaultColorSchemesManager.xml (Darcula), PythonDarcula.xml, darcula.theme.json,
+#         themes/Light.xml (IntelliJ Light), PythonDefault.xml, intellijlaf.theme.json
+# DefaultColorSchemesManager.xml SHA-256: cc749da2ebc9a6f98518dc6378e2863008597e97c4867e475694783e9992b54f
+# Light.xml SHA-256: ea2af41e12491f0681b4b5b3dcafe84245a2b56805f8d991b65df73c1a4b2dbb
+# Native JetBrains Darcula (#2B2B2B) and IntelliJ Light (#FFFFFF) editor palettes are preserved.
+# Python syntax maps official Darcula/Default attributes: keywords, strings, numbers, comments,
+# docstrings, definitions, builtins, self/cls, constants, decorators/metadata, and separators.
+# Qt chrome, panel edges, tab strips, and editor interaction states are adapted for Spyder contrast.
+---
+name: jetbrains
+display_name: JetBrains
+description: JetBrains Darcula dark and IntelliJ Light schemes adapted for Spyder
+author: JetBrains s.r.o.; Spyder adaptation
+version: 1.0.0
+license: Apache-2.0
+tags:
+- jetbrains
+- pycharm
+- darcula
+- intellij-light
+- dark
+- light
+variants:
+  dark: true
+  light: true

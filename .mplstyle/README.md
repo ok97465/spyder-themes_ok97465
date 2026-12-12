@@ -1,7 +1,7 @@
 # Matplotlib 스타일
 
-이 저장소의 다크 테마 33개에 맞춰 사용할 수 있는 Matplotlib 스타일
-27개입니다. 기존 VS Code Modern에 26개를 추가했습니다. 테마의 배경 색조와
+이 저장소의 다크 테마 36개에 맞춰 사용할 수 있는 Matplotlib 스타일
+30개입니다. 기존 VS Code Modern에 29개를 추가했습니다. 테마의 배경 색조와
 강조색을 바탕으로, Spyder 배경보다 조금 밝은 figure와 axes를 사용합니다.
 데이터 기본 6~8색, 글자, 눈금, 격자, 범례, 오류 막대, 박스 플롯과 저장
 배경을 함께 설정합니다. 크기·글꼴·간격은 기존 Modern 스타일과 같습니다.
@@ -17,12 +17,14 @@ VS Code Modern의 기존 파일은 그대로 유지합니다.
 | Carbonfox | [carbonfox-dark.mplstyle](carbonfox-dark.mplstyle) | 중성 회색, 선명한 파랑·분홍·초록 |
 | Catppuccin Mocha | [catppuccin-mocha-dark.mplstyle](catppuccin-mocha-dark.mplstyle) | 보랏빛 배경과 파스텔 |
 | Dracula | [dracula-dark.mplstyle](dracula-dark.mplstyle) | 청회색, 밝은 초록·분홍·보라 |
+| Everforest | [everforest-dark.mplstyle](everforest-dark.mplstyle) | 짙은 회록색, 차분한 올리브·살구·청록 |
 | Flexoki | [flexoki-dark.mplstyle](flexoki-dark.mplstyle) | 먹색, 차분한 흙빛·청록 |
 | GitHub Dark | [github-dark.mplstyle](github-dark.mplstyle) | 짙은 남색, 파랑·살구·민트 |
 | GitHub Dark Dimmed | [github-dark-dimmed.mplstyle](github-dark-dimmed.mplstyle) | 밝아진 슬레이트 배경, 부드러운 강조색 |
 | Gruvbox | [gruvbox-dark.mplstyle](gruvbox-dark.mplstyle) | 따뜻한 회갈색, 노랑·초록·빨강 |
 | Horizon | [horizon-dark.mplstyle](horizon-dark.mplstyle) | 청회색, 장미색·살구·청록 |
 | Inkpot | [inkpot-dark.mplstyle](inkpot-dark.mplstyle) | 보랏빛 회색, 청보라·연주황·청록 |
+| JetBrains | [jetbrains-dark.mplstyle](jetbrains-dark.mplstyle) | Darcula 회색, 파랑·주황·노랑·초록 |
 | Kanagawa Dragon | [kanagawa-dragon-dark.mplstyle](kanagawa-dragon-dark.mplstyle) | 따뜻한 먹색, 채도를 낮춘 자연색 |
 | Material | [material-dark.mplstyle](material-dark.mplstyle) | 푸른 회색, 밝은 파스텔 |
 | Miami Nights | [miami-nights-dark.mplstyle](miami-nights-dark.mplstyle) | 보랏빛 배경, 네온 강조색 |
@@ -33,6 +35,7 @@ VS Code Modern의 기존 파일은 그대로 유지합니다.
 | Obsidian | [obsidian-dark.mplstyle](obsidian-dark.mplstyle) | 차가운 회색, 초록·주황·청보라 |
 | One Dark Pro | [one-dark-pro-dark.mplstyle](one-dark-pro-dark.mplstyle) | 청회색, 파랑·황토·보라 |
 | PaperColor | [papercolor-dark.mplstyle](papercolor-dark.mplstyle) | 중성 회색, 선명한 터미널 계열 색 |
+| Rosé Pine | [rose-pine-dark.mplstyle](rose-pine-dark.mplstyle) | 짙은 남보라 배경, 옥색·장미·금색 |
 | Solarized | [solarized-dark.mplstyle](solarized-dark.mplstyle) | 푸른 녹색 배경, 따뜻한 글자색 |
 | Spyder | [spyder-dark.mplstyle](spyder-dark.mplstyle) | 남색, 밝은 파랑·보라·노랑 |
 | Sublime Mariana | [sublime-mariana-dark.mplstyle](sublime-mariana-dark.mplstyle) | 슬레이트 배경, 부드러운 주황·청록 |
@@ -55,7 +58,7 @@ VS Code Modern의 기존 파일은 그대로 유지합니다.
 | VS Code 2017 | [vscode-modern-dark.mplstyle](vscode-modern-dark.mplstyle) | 핵심 구문색이 Modern과 같음 |
 | VS Code 2026 | [github-dark.mplstyle](github-dark.mplstyle) | 파랑·라일락·살구·빨강이 GitHub 계열과 겹침 |
 
-Alabaster와 Rosé Pine Dawn은 라이트 전용이므로 대상에서 제외했습니다.
+Alabaster, GitHub Light, Rosé Pine Dawn은 라이트 전용이므로 대상에서 제외했습니다.
 고대비 테마인 Modus와 VS Code High Contrast는 배경이 비슷하지만 데이터
 배색 차이가 있어 둘 다 유지합니다. GitHub Dimmed도 배경 밝기와 강조색의
 차이가 커 별도로 유지합니다.

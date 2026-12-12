@@ -1,0 +1,20 @@
+# Adapted from Primer's official GitHub Light theme (MIT).
+# Source: github.github-vscode-theme 6.6.1, themes/light-default.json
+# light-default.json SHA-256: 01f30302a5ee3f6f14c5f2b1ee2b66e6d839f07e58e2114c0aaed36f657bed52
+# Native GitHub Light Default editor background (#FFFFFF), foreground (#1F2328),
+# syntax colors, six rainbow bracket colors, and tab.activeBorderTop (#FD8C73) are preserved.
+# Secondary button surfaces (#E6EAEF) and text (#1F2328) keep tab scroll arrows readable;
+# inactive tab/Help background (#C8D0D8) and pane borders keep >= 1.4:1 boundary contrast.
+---
+name: github-light
+display_name: GitHub Light
+description: A Spyder adaptation of the official GitHub Light Default theme
+author: Primer / GitHub; adapted for Spyder
+version: 1.0.0
+license: MIT
+tags:
+- github
+- light
+variants:
+  dark: false
+  light: true

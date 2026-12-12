@@ -1333,9 +1333,13 @@ def _render_one(args: argparse.Namespace) -> dict:
     from spyder.plugins.editor.panels.scrollflag import ScrollFlagArea
 
     scroll_flags = editor.panels.get(ScrollFlagArea)
-    scroll_flags.update_flags.cancel()
-    scroll_flags._update_flags_thread.quit()
-    scroll_flags._update_flags_thread.wait()
+    if hasattr(scroll_flags, "_flags_timer"):
+        scroll_flags._flags_timer.stop()
+    if hasattr(scroll_flags.update_flags, "cancel"):
+        scroll_flags.update_flags.cancel()
+    if hasattr(scroll_flags, "_update_flags_thread"):
+        scroll_flags._update_flags_thread.quit()
+        scroll_flags._update_flags_thread.wait()
     window.close()
     return data
 

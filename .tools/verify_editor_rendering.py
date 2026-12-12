@@ -320,9 +320,13 @@ def render(args):
     from spyder.plugins.editor.panels.scrollflag import ScrollFlagArea
 
     flags = editor.panels.get(ScrollFlagArea)
-    flags.update_flags.cancel()
-    flags._update_flags_thread.quit()
-    flags._update_flags_thread.wait()
+    if hasattr(flags, "_flags_timer"):
+        flags._flags_timer.stop()
+    if hasattr(flags.update_flags, "cancel"):
+        flags.update_flags.cancel()
+    if hasattr(flags, "_update_flags_thread"):
+        flags._update_flags_thread.quit()
+        flags._update_flags_thread.wait()
     result = {
         "theme": args._theme, "variant": args._variant,
         "status": "ok" if all(check["passed"] for check in checks) else "error",

@@ -1,0 +1,25 @@
+# Rosé Pine: official source colors adapted to Spyder.
+# Upstream author: Rosé Pine. License: MIT (notice in LICENSE).
+# Source: mvllow.rose-pine 2.15.2, themes/rose-pine-color-theme.json
+# rose-pine-color-theme.json SHA-256: 2c9270ee0a307739257d6331b6314f4b862c5f5bac32b798211ba9ffc50d6b02
+# Main dark variant only (counterpart to rose-pine-dawn). Original base #191724 and native syntax colors are preserved.
+# Generic keyword/storage -> pine; definitions/numbers -> rose; types/classes -> foam; strings/docstrings -> gold.
+# Comments retain italics. Variable/instance/call roles retain italics; parameters/inherited-class use iris italics.
+# Builtin functions use support.function love italics; builtin types use support foam; constants use rose/pine.
+# All six original bracket colors and their 50% alpha are RGB-composited over editor.background #191724.
+# Toolbar (#1B1927), surface (#1F1D2E), and raised secondary buttons (#2A273F) keep controls and tab scroll arrows legible.
+---
+name: rose-pine
+display_name: Rosé Pine
+description: Rosé Pine dark palette adapted for the Spyder interface and Python editor
+author: Rosé Pine; Spyder adaptation
+version: 1.0.0
+license: MIT
+# The source explicitly removes group/panel/tab boundaries throughout its UI.
+pane_border_policy: borderless
+tags:
+- rose-pine
+- dark
+variants:
+  dark: true
+  light: false

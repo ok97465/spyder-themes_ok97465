@@ -1,0 +1,114 @@
+# Rosé Pine Dark companion for Matplotlib.
+# Palette source: ../rose-pine/colorsystem.yaml and mappings.yaml.
+# Surfaces and selected colors are adapted for contrast on dark plots.
+# Typography/layout follow vscode-modern-dark; no other style is required.
+# Apply before creating figures: plt.style.use(['default', '/path/to/this.mplstyle'])
+# Hex colors omit the hash, except scatter.edgecolors, which needs quoted hex.
+
+# Figure and axes
+figure.facecolor: 191724
+figure.edgecolor: 191724
+figure.figsize: 7, 4.5
+figure.dpi: 120
+figure.titlesize: 14
+figure.titleweight: medium
+axes.facecolor: 1F1D2E
+axes.edgecolor: 908CAA
+axes.linewidth: 0.8
+axes.labelcolor: E0DEF4
+axes.labelsize: 11
+axes.labelpad: 6
+axes.titlecolor: EBE9FA
+axes.titlesize: 12
+axes.titleweight: medium
+axes.titlepad: 10
+axes.axisbelow: True
+axes.grid: True
+axes.grid.which: major
+axes.grid.axis: both
+axes.spines.top: False
+axes.spines.right: False
+axes.formatter.useoffset: True
+axes.unicode_minus: True
+axes.prop_cycle: cycler('color', ['9CCFD8', 'EBBCBA', 'F6C177', 'C4A7E7', 'EB6F92', '5D9AB3', 'E0DEF4', 'A8D5BA'])
+
+# Text, ticks and restrained grid lines
+font.size: 11
+text.color: E0DEF4
+mathtext.fontset: dejavusans
+xtick.color: B8B5D1
+ytick.color: B8B5D1
+xtick.labelsize: 10
+ytick.labelsize: 10
+xtick.direction: out
+ytick.direction: out
+xtick.major.size: 4
+ytick.major.size: 4
+xtick.minor.size: 2.5
+ytick.minor.size: 2.5
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+xtick.minor.width: 0.6
+ytick.minor.width: 0.6
+xtick.top: False
+ytick.right: False
+grid.color: 3C3854
+grid.alpha: 0.65
+grid.linewidth: 0.6
+grid.linestyle: -
+
+# Lines, markers, bars and error bars
+lines.color: 9CCFD8
+lines.linewidth: 1.8
+lines.markersize: 5
+lines.markeredgewidth: 0.6
+lines.solid_capstyle: round
+patch.facecolor: 9CCFD8
+patch.edgecolor: 191724
+patch.linewidth: 0.7
+patch.force_edgecolor: True
+scatter.edgecolors: "#191724"
+errorbar.capsize: 3
+hist.bins: 30
+
+# Opaque legend: data behind the legend cannot obscure its labels.
+legend.facecolor: 26233A
+legend.edgecolor: 908CAA
+legend.framealpha: 1
+legend.frameon: True
+legend.fancybox: True
+legend.fontsize: 10
+legend.title_fontsize: 10
+legend.labelcolor: E0DEF4
+legend.borderpad: 0.6
+legend.labelspacing: 0.4
+legend.handlelength: 2.2
+
+# Distribution plots (including Matplotlib's default unfilled boxplots)
+boxplot.boxprops.color: E0DEF4
+boxplot.boxprops.linewidth: 1.1
+boxplot.whiskerprops.color: B8B5D1
+boxplot.whiskerprops.linewidth: 1.1
+boxplot.capprops.color: B8B5D1
+boxplot.capprops.linewidth: 1.1
+boxplot.medianprops.color: F6C177
+boxplot.medianprops.linewidth: 1.8
+boxplot.flierprops.marker: o
+boxplot.flierprops.markerfacecolor: none
+boxplot.flierprops.markeredgecolor: EBBCBA
+boxplot.flierprops.markersize: 4
+boxplot.meanprops.color: 9CCFD8
+boxplot.meanprops.marker: D
+boxplot.meanprops.markerfacecolor: 9CCFD8
+boxplot.meanprops.markeredgecolor: 191724
+
+# Perceptually ordered default for heatmaps; colors remain data-dependent.
+image.cmap: viridis
+
+# Preserve the dark background in PNG/SVG/PDF and Spyder's inline images.
+savefig.facecolor: auto
+savefig.edgecolor: auto
+savefig.transparent: False
+savefig.dpi: 180
+savefig.bbox: tight
+savefig.pad_inches: 0.12

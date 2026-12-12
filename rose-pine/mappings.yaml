@@ -1,0 +1,178 @@
+# Rosé Pine: official source colors adapted to Spyder.
+---
+color_classes:
+  EditorStatesDark: RosePineEditorStatesDark
+  PopupAuditDark: QtPopupAuditDark
+  ErrorUiDark: QtErrorDark
+  ChromeDark: ChromeDark
+  SurfaceDark: RosePineSurfaceDark
+  NativeUiDark: RosePineNativeUiDark
+  GroupDark: RosePineGroupDark
+  SyntaxDark: RosePineSyntaxDark
+  PythonDark: RosePinePythonDark
+  HelpDark: RosePineHelpDark
+  Logos: Logos
+semantic_mappings:
+  dark:
+    COLOR_MENU_BACKGROUND: PopupAuditDark.B10
+    COLOR_MENU_TEXT: PopupAuditDark.B20
+    COLOR_MENU_SELECTED_BACKGROUND: PopupAuditDark.B30
+    COLOR_MENU_SELECTED_TEXT: PopupAuditDark.B40
+    COLOR_MENU_BORDER: PopupAuditDark.B50
+    COLOR_SWITCHER_BACKGROUND: PopupAuditDark.B60
+    COLOR_SWITCHER_SELECTED_BACKGROUND: PopupAuditDark.B70
+    COLOR_SWITCHER_BORDER: PopupAuditDark.B80
+    COLOR_SWITCHER_INPUT_BACKGROUND: PopupAuditDark.B90
+    COLOR_BUTTON_TEXT: ChromeDark.B80
+    COLOR_BUTTON_BORDER: ChromeDark.B60
+    COLOR_BUTTON_PRESSED_BACKGROUND: ChromeDark.B50
+    COLOR_BUTTON_HOVER_BACKGROUND: ChromeDark.B40
+    COLOR_BUTTON_BACKGROUND: ChromeDark.B30
+    COLOR_TAB_BACKGROUND: ChromeDark.B20
+    COLOR_BACKGROUND_1: SurfaceDark.B10
+    COLOR_BACKGROUND_2: SurfaceDark.B20
+    COLOR_BACKGROUND_3: SurfaceDark.B30
+    COLOR_BACKGROUND_4: ChromeDark.B20
+    COLOR_BACKGROUND_5: SurfaceDark.B40
+    COLOR_BACKGROUND_6: SurfaceDark.B50
+    COLOR_TEXT_1: SurfaceDark.B60
+    COLOR_TEXT_2: SurfaceDark.B70
+    COLOR_TEXT_3: SurfaceDark.B70
+    COLOR_TEXT_4: SurfaceDark.B60
+    COLOR_ACCENT_1: SurfaceDark.B80
+    COLOR_ACCENT_2: EditorStatesDark.B30
+    COLOR_ACCENT_3: SurfaceDark.B90
+    COLOR_ACCENT_4: SurfaceDark.B30
+    COLOR_ACCENT_5: SurfaceDark.B100
+    COLOR_DISABLED: SurfaceDark.B70
+    COLOR_EMPTY: SurfaceDark.B30
+    COLOR_STATUSBAR_BACKGROUND: NativeUiDark.B10
+    COLOR_STATUSBAR_TEXT: NativeUiDark.B20
+    COLOR_TOOLBAR_BACKGROUND: ChromeDark.B10
+    COLOR_EDITOR_LINE_NUMBER: NativeUiDark.B30
+    COLOR_TAB_TEXT: NativeUiDark.B20
+    COLOR_TAB_SELECTED_TEXT: NativeUiDark.B20
+    COLOR_TAB_SELECTED_BACKGROUND: NativeUiDark.B10
+    COLOR_TAB_HOVER_BACKGROUND: ChromeDark.B70
+    COLOR_TAB_SELECTED_ACCENT: NativeUiDark.B50
+    COLOR_TREE_TEXT: NativeUiDark.B20
+    COLOR_TREE_INACTIVE_SELECTION_TEXT: NativeUiDark.B20
+    COLOR_TREE_HOVER_BACKGROUND: NativeUiDark.B40
+    COLOR_TREE_SELECTED_BACKGROUND: NativeUiDark.B60
+    COLOR_TREE_INACTIVE_SELECTION_BACKGROUND: NativeUiDark.B40
+    COLOR_TREE_SELECTED_TEXT: NativeUiDark.B20
+    COLOR_SUCCESS_1: SurfaceDark.B110
+    COLOR_SUCCESS_2: SurfaceDark.B120
+    COLOR_SUCCESS_3: SurfaceDark.B130
+    COLOR_SUCCESS_4: SurfaceDark.B140
+    COLOR_SUCCESS_5: SurfaceDark.B150
+    COLOR_ERROR_1: ErrorUiDark.B10
+    COLOR_ERROR_2: SurfaceDark.B170
+    COLOR_ERROR_3: SurfaceDark.B180
+    COLOR_ERROR_4: SurfaceDark.B190
+    COLOR_ERROR_5: SurfaceDark.B200
+    COLOR_WARN_1: SurfaceDark.B210
+    COLOR_WARN_2: SurfaceDark.B220
+    COLOR_WARN_3: SurfaceDark.B230
+    COLOR_WARN_4: SurfaceDark.B240
+    COLOR_WARN_5: SurfaceDark.B250
+    ICON_1: SurfaceDark.B60
+    ICON_2: SurfaceDark.B260
+    ICON_3: SurfaceDark.B270
+    ICON_4: SurfaceDark.B280
+    ICON_5: SurfaceDark.B290
+    ICON_6: SurfaceDark.B50
+    ICON_7: SurfaceDark.B290
+    GROUP_1: GroupDark.B10
+    GROUP_2: GroupDark.B20
+    GROUP_3: GroupDark.B30
+    GROUP_4: GroupDark.B40
+    GROUP_5: GroupDark.B50
+    GROUP_6: GroupDark.B60
+    GROUP_7: GroupDark.B70
+    GROUP_8: GroupDark.B80
+    GROUP_9: GroupDark.B90
+    GROUP_10: GroupDark.B100
+    GROUP_11: GroupDark.B110
+    GROUP_12: GroupDark.B120
+    COLOR_HIGHLIGHT_1: SurfaceDark.B30
+    COLOR_HIGHLIGHT_2: SurfaceDark.B40
+    COLOR_HIGHLIGHT_3: SurfaceDark.B30
+    COLOR_HIGHLIGHT_4: SurfaceDark.B100
+    COLOR_OCCURRENCE_1: SurfaceDark.B80
+    COLOR_OCCURRENCE_2: SurfaceDark.B10
+    COLOR_OCCURRENCE_3: SurfaceDark.B30
+    COLOR_OCCURRENCE_4: EditorStatesDark.B50
+    COLOR_OCCURRENCE_5: SurfaceDark.B40
+    EDITOR_BACKGROUND: SyntaxDark.B10
+    EDITOR_CURRENTLINE: EditorStatesDark.B20
+    EDITOR_CURRENTCELL: EditorStatesDark.B10
+    EDITOR_OCCURRENCE: EditorStatesDark.B40
+    EDITOR_CTRLCLICK: SyntaxDark.B20
+    EDITOR_SIDEAREAS: SyntaxDark.B10
+    EDITOR_MATCHED_P: EditorStatesDark.B60
+    EDITOR_UNMATCHED_P: SyntaxDark.B30
+    EDITOR_NORMAL: [SyntaxDark.B40, false, false]
+    EDITOR_KEYWORD: [SyntaxDark.B50, false, false]
+    EDITOR_MAGIC: [SyntaxDark.B60, false, true]
+    EDITOR_BUILTIN: [SyntaxDark.B70, false, true]
+    EDITOR_DEFINITION: [SyntaxDark.B80, false, false]
+    EDITOR_COMMENT: [SyntaxDark.B90, false, true]
+    EDITOR_STRING: [SyntaxDark.B100, false, false]
+    EDITOR_NUMBER: [SyntaxDark.B110, false, false]
+    EDITOR_INSTANCE: [SyntaxDark.B120, false, true]
+    EDITOR_SYMBOL: [SyntaxDark.B130, false, false]
+    EDITOR_OPERATOR: [PythonDark.B10, false, false]
+    EDITOR_WORD_OPERATOR: [PythonDark.B10, false, false]
+    EDITOR_PUNCTUATION: [PythonDark.B20, false, false]
+    EDITOR_SEPARATOR: [PythonDark.B20, false, false]
+    EDITOR_CLASS: [PythonDark.B30, false, false]
+    EDITOR_FUNCTION_CALL: [PythonDark.B40, false, true]
+    EDITOR_DOCSTRING: [PythonDark.B50, false, false]
+    EDITOR_TYPE: [PythonDark.B30, false, false]
+    EDITOR_BASECLASS: [PythonDark.B60, false, true]
+    EDITOR_STORAGE: [PythonDark.B10, false, false]
+    EDITOR_CONSTANT: [PythonDark.B70, false, false]
+    EDITOR_VARIABLE: [PythonDark.B40, false, true]
+    EDITOR_PARAMETER: [PythonDark.B60, false, true]
+    EDITOR_CLASS_REFERENCE: [PythonDark.B30, false, false]
+    EDITOR_BRACKET_1: [PythonDark.B80, false, false]
+    EDITOR_BRACKET_2: [PythonDark.B90, false, false]
+    EDITOR_BRACKET_3: [PythonDark.B100, false, false]
+    EDITOR_BRACKET_4: [PythonDark.B110, false, false]
+    EDITOR_BRACKET_5: [PythonDark.B120, false, false]
+    EDITOR_BRACKET_6: [PythonDark.B130, false, false]
+    PYTHON_LOGO_UP: Logos.B10
+    PYTHON_LOGO_DOWN: Logos.B20
+    SPYDER_LOGO_BACKGROUND: SurfaceDark.B10
+    SPYDER_LOGO_WEB: SurfaceDark.B60
+    SPYDER_LOGO_SNAKE: SurfaceDark.B60
+    SPECIAL_TABS_SEPARATOR: SurfaceDark.B40
+    SPECIAL_TABS_SELECTED: NativeUiDark.B10
+    COLOR_HEART: SurfaceDark.B280
+    TIP_TITLE_COLOR: SurfaceDark.B260
+    TIP_CHAR_HIGHLIGHT_COLOR: SurfaceDark.B70
+    OPACITY_TOOLTIP: 230
+    TAB_SELECTED_ACCENT_INNER_EDGE: 0
+    TAB_SELECTED_ACCENT_WIDTH: 1
+css_overrides:
+  --syn-operator: EDITOR_OPERATOR
+  --header-bg-color: HelpDark.B10
+  --header-text-color: HelpDark.B20
+  --syn-error-bg: HelpDark.B30
+  --warning-bg: HelpDark.B40
+  --link-color: HelpDark.B50
+  --hover-color: HelpDark.B60
+  --note-bg: COLOR_HIGHLIGHT_1
+  --border-light: COLOR_BACKGROUND_5
+appeal_overrides:
+  --heart: COLOR_HEART
+  --highlight: EDITOR_MAGIC
+  --hand: EDITOR_DEFINITION
+  --link-color: HelpDark.B50
+  --hover-color: HelpDark.B60
+pydoc_overrides:
+  --header-bg-color: HelpDark.B10
+  --header-text-color: HelpDark.B20
+  --link-color: HelpDark.B50
+  --hover-color: HelpDark.B60

@@ -1,0 +1,25 @@
+# Upstream repository: https://github.com/sainnhe/everforest-vscode
+# Source: themes/everforest-dark.json (Medium Dark), themes/everforest-light.json (Medium Light)
+# everforest-dark.json SHA-256: e8c71dc77f05f542d4b2e4baa533d85f56e527a03bcad8e5b9f8cf0c0c5f759e
+# everforest-light.json SHA-256: 96497a868ea6b4d1db65f1e0ba47df68ae23be436a2fc7678af28b812552cfdd
+# Native Everforest Dark (#2D353B) and Light (#FDF6E3) backgrounds, foregrounds, and syntax colors are preserved.
+# Python scopes match upstream TextMate and semanticTokenColors rules (class -> aqua, type -> blue, intrinsic -> purple, comments -> italic).
+# All six native rainbow bracket colors are retained in source order.
+# Qt chrome uses bg_dim/bg1-bg4 neutral surfaces with raised secondary-button labels so tab scroll arrows remain legible.
+---
+name: everforest
+display_name: Everforest
+description: Everforest Dark Medium and Light Medium palettes adapted for Spyder
+author: sainnhe; Spyder adaptation
+version: 1.0.0
+license: MIT
+tags:
+- everforest
+- green
+- warm
+- low-contrast
+- dark
+- light
+variants:
+  dark: true
+  light: true

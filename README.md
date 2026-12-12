@@ -10,13 +10,16 @@
 | [Carbonfox](carbonfox) | 무채색 짙은 회색 배경의 Nightfox 계열 다크 배색 |
 | [Catppuccin Mocha](catppuccin-mocha) | 부드러운 파스텔 계열의 개인 변형 |
 | [Dracula](dracula) | 보라색과 분홍색이 돋보이는 배색 |
+| [Everforest](everforest) | 차분한 녹색·올리브 계열의 저대비 다크·라이트 배색 |
 | [Flexoki](flexoki) | 먹색 다크와 따뜻한 종이색 라이트 배색 |
 | [GitHub Dark](github-dark) | GitHub의 Dark Default 배색 |
 | [GitHub Dark Dimmed](github-dark-dimmed) | 밝기를 낮춘 부드러운 GitHub 다크 배색 |
+| [GitHub Light](github-light) | GitHub의 Light Default 배색 |
 | [Gruvbox](gruvbox) | 따뜻한 복고풍 배색의 개인 변형 |
 | [Horizon](horizon) | 중성 배경과 따뜻한 강조색의 다크·Bright 라이트 배색 |
 | [IDLE](idle) | Python IDLE 기본 테마를 바탕으로 조정한 배색 |
 | [Inkpot](inkpot) | Vim InkPot 테마를 옮긴 배색 |
+| [JetBrains](jetbrains) | JetBrains Darcula 다크와 IntelliJ Light 배색 |
 | [Kanagawa Dragon](kanagawa-dragon) | 따뜻한 먹색 배경과 절제된 구문색의 다크 배색 |
 | [Material](material) | Material의 Oceanic 다크·Lighter 라이트 배색 |
 | [Miami Nights](miami-nights) | 네온 색상이 돋보이는 신스웨이브풍 배색 |
@@ -28,6 +31,7 @@
 | [Obsidian](obsidian) | Eclipse Obsidian을 바탕으로 조정한 배색 |
 | [One Dark Pro](one-dark-pro) | One Dark Pro의 다크 배색 |
 | [PaperColor](papercolor) | 무채색 배경에 선명한 구문색을 사용하는 다크·라이트 배색 |
+| [Rosé Pine](rose-pine) | 짙은 남보라 배경과 부드러운 파스텔 강조색의 다크 배색 |
 | [Rosé Pine Dawn](rose-pine-dawn) | 따뜻한 아이보리 배경과 부드러운 강조색의 라이트 배색 |
 | [Solarized](solarized) | Solarized를 바탕으로 색상 범위를 확장한 배색 |
 | [Spyder](spyder) | QDarkStyleSheet 기반의 Spyder 기본 배색 |
@@ -44,5 +48,5 @@
 커서 줄·현재 셀·선택 영역 등의 색상 구분 기준과 검증 방법은
 [에디터 상태색 검토](EDITOR_COLORS_KO.md)에 있습니다.
 
-Matplotlib 플롯용 스타일은 [mplstyle](mplstyle/README.md)에 있습니다.
-다크 테마 33개에 어울리는 27가지 배색을 `plt.style.use()`로 선택해 적용할 수 있습니다.
+Matplotlib 플롯용 스타일은 [.mplstyle](.mplstyle/README.md)에 있습니다.
+다크 테마 36개에 어울리는 30가지 배색을 `plt.style.use()`로 선택해 적용할 수 있습니다.
