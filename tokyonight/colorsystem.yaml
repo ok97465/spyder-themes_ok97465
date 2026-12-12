@@ -263,10 +263,10 @@ TokyoNightNativeUiDark:
   B10: '#16161E'
   B20: '#A9B1D6'
   B30: '#16161E'
-  B40: '#3B4261'
+  B40: '#68709A'  # Adapted line number for >= 3:1 legibility on #1A1B26
   B50: '#3B4261'
-  B60: '#15161E'
-  B70: '#7AA2F7'
+  B60: '#C0CAF5'  # Selected tab foreground on #1A1B26
+  B70: '#1A1B26'  # Selected tab fill matching EDITOR_BACKGROUND
   B80: '#16161E'
   B90: '#7AA2F7'
   B100: '#292E42'
@@ -296,14 +296,14 @@ TokyoNightNativeUiLight:
   B10: '#D0D5E3'
   B20: '#6172B0'
   B30: '#D0D5E3'
-  B40: '#A8AECB'
+  B40: '#68709A'  # Upstream dark5 for >= 3:1 line numbers on #E1E2E7
   B50: '#A8AECB'
   B60: '#B4B5B9'
-  B70: '#2E7DE9'
+  B70: '#E1E2E7'  # Selected tab fill matching EDITOR_BACKGROUND
   B80: '#D0D5E3'
   B90: '#2E7DE9'
   B100: '#C4C8DA'
-  B110: '#C4C8DA'
+  B110: '#B7C1E3'  # Upstream bg_visual for visible tree selection
   B120: '#C4C8DA'
   B130: '#6172B0'
   B140: '#6172B0'
@@ -360,16 +360,16 @@ TokyonightInterfaceDark:
   B80: '#283457'  # button pressed
   B90: '#565F89'  # button border
 TokyonightInterfaceLight:
-  B10: '#ECEEF5'  # toolbar, Qt Day adaptation for readable blue labels
+  B10: '#BFC4D7'  # toolbar, cool slate darker than BG1 (#D0D5E3)
   B20: '#E8E9EE'  # inactive tab, lifted from the Day editor surface
-  B30: '#3760BF'  # inactive tab text
-  B40: '#ECEEF5'  # tab hover
+  B30: '#283457'  # inactive tab text
+  B40: '#BFC5DA'  # tab hover
   B50: '#C4C8DA'  # button
   B60: '#283457'  # button text
   B70: '#D0D5E3'  # button hover
   B80: '#B7C1E3'  # button pressed
   B90: '#8990B3'  # button border
-  B100: '#0C0E14'  # selected tab text
+  B100: '#283457'  # selected tab text
 
 # Qt UI boundary review (2026-11-13): inactive dock tabs and the legacy
 # Help frame share COLOR_BACKGROUND_4. These neutral adjustments keep
@@ -384,7 +384,7 @@ QtInterfaceReviewDark:
   B10: '#2E3347'  # COLOR_BACKGROUND_4, COLOR_TAB_BACKGROUND
 
 QtInterfaceReviewLight:
-  B10: '#FBFCFF'  # COLOR_BACKGROUND_4, COLOR_TAB_BACKGROUND
+  B10: '#AAB1C7'  # COLOR_BACKGROUND_4, COLOR_TAB_BACKGROUND
   B20: '#B0B4C1'  # COLOR_ACCENT_3
   B30: '#283457'  # COLOR_TEXT_1
 

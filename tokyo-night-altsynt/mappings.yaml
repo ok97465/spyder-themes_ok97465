@@ -62,7 +62,7 @@ semantic_mappings:
     COLOR_ACCENT_5: AccentDark.B50
     COLOR_DISABLED: SurfaceDark.B110
     COLOR_EMPTY: SurfaceDark.B240
-    COLOR_EDITOR_LINE_NUMBER: SurfaceDark.B240
+    COLOR_EDITOR_LINE_NUMBER: SurfaceDark.B270
     COLOR_TOOLBAR_BACKGROUND: InterfaceDark.B10
     COLOR_STATUSBAR_BACKGROUND: SurfaceDark.B10
     COLOR_STATUSBAR_TEXT: SurfaceDark.B90

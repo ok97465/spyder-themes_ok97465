@@ -38,6 +38,7 @@ AltSurfaceDark:
   B240: '#484B5C'  # editorLineNumber.foreground
   B250: '#F7768E'  # tab.activeBorderTop / progressBar.background
   B260: '#8F97B9'  # list.inactiveSelectionForeground (#C0CAF5AD) over #282C3B.
+  B270: '#68709A'  # Adapted line number for >= 3:1 legibility on #1A1B26
 AltBlue:
   B0: '#000000'
   B10: '#0A0F18'

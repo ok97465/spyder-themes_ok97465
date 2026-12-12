@@ -323,7 +323,7 @@ MaterialNativeUiDark:
   B10: '#263238'
   B20: '#78909C'
   B30: '#263238'
-  B40: '#37474F'
+  B40: '#748B96'  # Adapted line number for >= 3:1 legibility on #263238
   B50: '#546E7A'
   B60: '#FFFFFF'
   B70: '#263238'
@@ -357,7 +357,7 @@ MaterialNativeUiLight:
   B10: '#FAFAFA'
   B20: '#90A4AE'
   B30: '#FAFAFA'
-  B40: '#CFD8DC'
+  B40: '#7D8F97'  # Adapted line number for >= 3:1 legibility on #FAFAFA
   B50: '#B0BEC5'
   B60: '#455A64'
   B70: '#FAFAFA'

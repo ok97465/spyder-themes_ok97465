@@ -272,7 +272,7 @@ AyuNativeUiDark:
   B10: '#010102'
   B20: '#5A6378'
   B30: '#010102'
-  B40: '#404758'
+  B40: '#636D83'  # Adapted line number for >= 3:1 legibility on #10141C
   B50: '#5A6378'
   B60: '#BFBDB6'
   B70: '#10141C'
@@ -308,7 +308,7 @@ AyuNativeUiLight:
   B10: '#EBEEF0'
   B20: '#828E9F'
   B30: '#EBEEF0'
-  B40: '#CBD0D7'
+  B40: '#828A95'  # Adapted line number for >= 3:1 legibility on #FCFCFC
   B50: '#828E9F'
   B60: '#5C6166'
   B70: '#FCFCFC'

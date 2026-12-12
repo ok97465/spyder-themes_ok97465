@@ -213,7 +213,7 @@ OneDarkProNativeDark:
   B10: '#21252B'
   B20: '#9DA5B4'
   B30: '#282C34'
-  B40: '#495162'
+  B40: '#747D8F'  # Adapted line number for >= 3:1 legibility on #282C34
   B50: '#7F8184'
   B60: '#DCDCDC'
   B70: '#282C34'
